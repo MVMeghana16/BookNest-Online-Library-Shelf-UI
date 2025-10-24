@@ -1,0 +1,180 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+    * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            display: flex;
+            font-family: Arial, sans-serif;
+            background-color: #fdfaf3;
+            color: #3b2f2f;
+        }
+
+        /* Sidebar */
+        aside {
+            width: 220px;
+            background: #8b5e3c;
+            color: white;
+            min-height: 100vh;
+            padding: 1.5rem;
+            position: fixed;
+            top: 0;
+            left: 0;
+        }
+
+        aside h2 {
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+
+        aside nav ul {
+            list-style: none;
+        }
+
+        aside nav ul li {
+            padding: 0.7rem;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        aside nav ul li:hover {
+            background: #a97454;
+        }
+
+        /* Main */
+        main {
+            margin-left: 240px;
+            padding: 1.5rem;
+            flex: 1;
+        }
+
+        /* Hero Banner */
+        .hero {
+            background: linear-gradient(to right, #d2b48c, #f5deb3);
+            padding: 2rem;
+            border-radius: 10px;
+            margin-bottom: 2rem;
+        }
+
+        .hero h1 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+        }
+
+        /* Book Grid */
+        .book-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .book-card {
+            background: #fff;
+            padding: 1rem;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s ease;
+            position: relative;
+        }
+
+        .book-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .book-cover img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 0.8rem;
+        }
+
+        .book-title {
+            font-weight: bold;
+            font-size: 1rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .book-author {
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .stars {
+            color: goldenrod;
+            margin-bottom: 0.5rem;
+            cursor: pointer;
+        }
+
+        /* Hover popup for reviews */
+        .review-popup {
+            display: none;
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background: #fff7e6;
+            border: 1px solid #d2b48c;
+            padding: 0.5rem;
+            border-radius: 6px;
+            font-size: 0.8rem;
+            width: 150px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+            z-index: 5;
+        }
+
+        .book-card:hover .review-popup {
+            display: block;
+        }
+
+        .genre {
+            display: inline-block;
+            padding: 0.2rem 0.6rem;
+            background: #f5deb3;
+            border-radius: 5px;
+            font-size: 0.8rem;
+        }
+
+        /* Recommended Reads */
+        .recommended {
+            margin-top: 2rem;
+        }
+
+        .recommended h2 {
+            margin-bottom: 1rem;
+        }
+
+        .rec-list {
+            display: flex;
+            gap: 1rem;
+            overflow-x: auto;
+            padding-bottom: 1rem;
+        }
+
+        .rec-book img {
+            flex: 0 0 auto;
+            width: 140px;
+            height: 200px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            object-fit: cover;
+        }
+
+
+        @media (max-width: 768px) {
+            aside {
+                display: none;
+            }
+
+            main {
+                margin-left: 0;
+            }
+        }
